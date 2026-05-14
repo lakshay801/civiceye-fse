@@ -1,0 +1,9 @@
+<svg width="96" height="96" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">CivicEye icon</title>
+  <desc id="desc">A flat CE monogram in a municipal green rounded square with simple civic grid blocks.</desc>
+  <rect width="96" height="96" rx="18" fill="#1f5f4a"/>
+  <path d="M24 26h48v6H24v-6Z" fill="#d7c28a"/>
+  <path d="M29 38h9v9h-9v-9Zm15 0h9v9h-9v-9Zm15 0h9v9h-9v-9Zm-30 15h9v9h-9v-9Zm15 0h9v9h-9v-9Zm15 0h9v9h-9v-9Z" fill="#f6f1e6"/>
+  <path d="M30 73V61h7v7h22v-7h7v12H30Z" fill="#f6f1e6"/>
+  <path d="M33 32c-7 0-12 5-12 16s5 16 12 16h5v-7h-4c-4 0-6-3-6-9s2-9 6-9h4v-7h-5Zm30 0H46v32h18v-7H53v-6h10v-7H53v-5h10v-7Z" fill="#ffffff"/>
+</svg>

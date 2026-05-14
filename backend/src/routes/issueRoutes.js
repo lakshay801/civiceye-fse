@@ -9,12 +9,9 @@ const {
 } = require("../controllers/issueController");
 
 const upload = require("../config/multer");
-const { protect } = require("../middlewares/authMiddleware"); // ✅ FIXED
+const { protect } = require("../middlewares/authMiddleware");
 
-// PUBLIC ROUTE
 router.get("/", getIssues);
-
-// PROTECTED ROUTES
 router.post("/", protect, upload.single("image"), createIssue);
 router.delete("/:id", protect, deleteIssue);
 router.patch("/:id", protect, updateIssue);

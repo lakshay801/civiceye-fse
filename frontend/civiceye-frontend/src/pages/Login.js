@@ -1,9 +1,8 @@
 import React, { useState } from "react";
 import axios from "axios";
+import API_BASE_URL from "../config/api";
 
-const API_BASE_URL = "http://localhost:5000";
-
-export default function Login({ setIsLoggedIn, setIsLogin }) {
+export default function Login({ onLoginSuccess, setIsLogin }) {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [loading, setLoading] = useState(false);
@@ -22,8 +21,13 @@ export default function Login({ setIsLoggedIn, setIsLogin }) {
       });
 
       localStorage.setItem("token", res.data.token);
-      setIsLoggedIn(true);
-      alert("Login successful");
+      localStorage.setItem("user", JSON.stringify(res.data.user));
+      onLoginSuccess(res.data.user);
+      alert(
+        res.data.user?.role === "ADMIN"
+          ? "Admin login successful"
+          : "Login successful"
+      );
     } catch (error) {
       const message = error.response?.data?.message || "Login failed";
       alert(message);
